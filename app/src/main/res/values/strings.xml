@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Spyder</string>
+    <string name="vpn_notification_channel_name">Spyder Packet Inspector</string>
+    <string name="vpn_notification_channel_desc">Status notification for local VPN network traffic inspection</string>
+    <string name="vpn_notification_title">Spyder Active</string>
+    <string name="vpn_notification_text">Inspecting local network packets and DNS queries</string>
+    <string name="threat_notification_channel_name">Threat Intelligence Alerts</string>
+    <string name="threat_notification_channel_desc">Alerts when VirusTotal flags a malicious domain or IP</string>
+    <string name="nav_overview">Overview</string>
+    <string name="nav_your_traffic">Your Traffic</string>
+    <string name="nav_pentest">Pentest</string>
+    <string name="nav_network_scan">Network Scan</string>
+    <string name="nav_radio_spy">Radio Spy</string>
+</resources>

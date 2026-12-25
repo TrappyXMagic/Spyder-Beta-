@@ -1,0 +1,6 @@
+{
+  "name": "Spyder",
+  "description": "Android network traffic auditor, top domains and IPs reporter, and VirusTotal threat intelligence analyzer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
